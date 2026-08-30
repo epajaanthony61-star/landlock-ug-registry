@@ -1,0 +1,8 @@
+```
+# Documentation and wireframes
+docs/
+wireframes/
+
+# Database files
+*.sql
+```
